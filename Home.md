@@ -15,4 +15,5 @@
 * `update fallback [email]`: updates the fallback (must be an admin in order to do this)
 * `bot issues`: lists the number of github issues chat bot has
 * `bot stats`: lists the number of total matches made by chat bot to date
+* `bot users`: shows the number of currently active users on chat bot
 
